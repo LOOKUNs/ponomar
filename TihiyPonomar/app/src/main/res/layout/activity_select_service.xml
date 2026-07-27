@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_dark"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_service_type"
+        android:textColor="@color/accent"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbLiturgy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/type_liturgy"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/accent"
+            android:padding="12dp"/>
+
+        <RadioButton
+            android:id="@+id/rbHierarchical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/type_hierarchical"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/accent"
+            android:padding="12dp"/>
+
+        <RadioButton
+            android:id="@+id/rbVespers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/type_vespers"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/accent"
+            android:padding="12dp"/>
+
+        <RadioButton
+            android:id="@+id/rbPanikhida"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/type_panikhida"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/accent"
+            android:padding="12dp"/>
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_role"
+        android:textColor="@color/accent"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginTop="28dp"
+        android:layout_marginBottom="12dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgRole"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbAltar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/role_altar"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/accent"
+            android:padding="12dp"/>
+
+        <RadioButton
+            android:id="@+id/rbBell"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/role_bell"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/accent"
+            android:padding="12dp"/>
+
+        <RadioButton
+            android:id="@+id/rbProsphora"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/role_prosphora"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/accent"
+            android:padding="12dp"/>
+
+        <RadioButton
+            android:id="@+id/rbNovice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/role_novice"
+            android:textColor="@color/text_primary"
+            android:buttonTint="@color/accent"
+            android:padding="12dp"/>
+    </RadioGroup>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGo"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Поехали"
+        android:textSize="18sp"
+        app:backgroundTint="@color/primary"
+        app:cornerRadius="12dp"/>
+
+</LinearLayout>
